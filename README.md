@@ -1,5 +1,7 @@
 # Re-stack in Order of Selection
 
+**Made for [Ink/Stitch](https://inkstitch.org) machine embroidery.**
+
 An Inkscape extension that changes the stacking order (z-order) of objects to match the order you clicked them.
 
 The first object you select stays where it is. Every other selected object moves directly above it, in the order you selected them. Objects that come from a different group or layer keep their size and position on the canvas.
